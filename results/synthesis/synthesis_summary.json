@@ -1,0 +1,178 @@
+{
+  "tools": {
+    "xilinx_synthesis": "Yosys 0.72 synth_xilinx -family xc7 (Vivado not installed on host)",
+    "ecp5_pnr_timing": "Yosys 0.72 synth_ecp5 + nextpnr-ecp5 (LFE5U-85F-CABGA756-6)",
+    "power_note": "Power is not estimated or measured (Vivado Power Analyzer / hardware board unavailable)."
+  },
+  "configurations": [
+    {
+      "tag": "LMS_D0_Q3.13_extW24",
+      "data_w": 16,
+      "extra_w_frac": 8,
+      "pipelined": false,
+      "output_latency_cycles": 0,
+      "adaptation_delay_D": 0,
+      "xilinx_xc7_yosys": {
+        "lut": 1339,
+        "ff": 345,
+        "dsp48e1": 19,
+        "carry4": 124,
+        "bram": 0,
+        "muxf": 2
+      },
+      "ecp5_yosys": {
+        "lut4": 1405,
+        "ff": 345,
+        "mult18x18d": 28,
+        "ccu2c": 619,
+        "dp16kd": 0
+      },
+      "ecp5_pnr_completed": true,
+      "timing_met_50mhz": false,
+      "fmax_mhz_ecp5": 14.27,
+      "critical_path_ns_ecp5": 70.0770847932726,
+      "throughput_msps_ecp5": 14.27
+    },
+    {
+      "tag": "DLMS_D1_Q3.13_extW24",
+      "data_w": 16,
+      "extra_w_frac": 8,
+      "pipelined": false,
+      "output_latency_cycles": 0,
+      "adaptation_delay_D": 1,
+      "xilinx_xc7_yosys": {
+        "lut": 1352,
+        "ff": 563,
+        "dsp48e1": 19,
+        "carry4": 124,
+        "bram": 0,
+        "muxf": 2
+      },
+      "ecp5_yosys": {
+        "lut4": 1772,
+        "ff": 563,
+        "mult18x18d": 28,
+        "ccu2c": 780,
+        "dp16kd": 0
+      },
+      "ecp5_pnr_completed": true,
+      "timing_met_50mhz": false,
+      "fmax_mhz_ecp5": 12.64,
+      "critical_path_ns_ecp5": 79.1139240506329,
+      "throughput_msps_ecp5": 12.64
+    },
+    {
+      "tag": "DLMS_D6_Q3.13_direct",
+      "data_w": 16,
+      "extra_w_frac": 0,
+      "pipelined": true,
+      "output_latency_cycles": 3,
+      "adaptation_delay_D": 6,
+      "xilinx_xc7_yosys": {
+        "lut": 834,
+        "ff": 1359,
+        "dsp48e1": 19,
+        "carry4": 79,
+        "bram": 0,
+        "muxf": 0
+      },
+      "ecp5_yosys": {
+        "lut4": 817,
+        "ff": 1647,
+        "mult18x18d": 19,
+        "ccu2c": 370,
+        "dp16kd": 0
+      },
+      "ecp5_pnr_completed": true,
+      "timing_met_50mhz": true,
+      "fmax_mhz_ecp5": 67.13,
+      "critical_path_ns_ecp5": 14.896469536719799,
+      "throughput_msps_ecp5": 67.13
+    },
+    {
+      "tag": "DLMS_D6_Q3.13_extW24",
+      "data_w": 16,
+      "extra_w_frac": 8,
+      "pipelined": true,
+      "output_latency_cycles": 3,
+      "adaptation_delay_D": 6,
+      "xilinx_xc7_yosys": {
+        "lut": 1201,
+        "ff": 1511,
+        "dsp48e1": 19,
+        "carry4": 142,
+        "bram": 0,
+        "muxf": 0
+      },
+      "ecp5_yosys": {
+        "lut4": 1105,
+        "ff": 1799,
+        "mult18x18d": 28,
+        "ccu2c": 631,
+        "dp16kd": 0
+      },
+      "ecp5_pnr_completed": true,
+      "timing_met_50mhz": true,
+      "fmax_mhz_ecp5": 59.77,
+      "critical_path_ns_ecp5": 16.730801405387318,
+      "throughput_msps_ecp5": 59.77
+    },
+    {
+      "tag": "DLMS_D8_Q3.13_extW24",
+      "data_w": 16,
+      "extra_w_frac": 8,
+      "pipelined": true,
+      "output_latency_cycles": 3,
+      "adaptation_delay_D": 8,
+      "xilinx_xc7_yosys": {
+        "lut": 1201,
+        "ff": 1947,
+        "dsp48e1": 19,
+        "carry4": 142,
+        "bram": 0,
+        "muxf": 0
+      },
+      "ecp5_yosys": {
+        "lut4": 1105,
+        "ff": 2235,
+        "mult18x18d": 28,
+        "ccu2c": 644,
+        "dp16kd": 0
+      },
+      "ecp5_pnr_completed": true,
+      "timing_met_50mhz": true,
+      "fmax_mhz_ecp5": 57.69,
+      "critical_path_ns_ecp5": 17.33402669440111,
+      "throughput_msps_ecp5": 57.69
+    },
+    {
+      "tag": "DLMS_D6_Q3.21_24b",
+      "data_w": 24,
+      "extra_w_frac": 0,
+      "pipelined": true,
+      "output_latency_cycles": 3,
+      "adaptation_delay_D": 6,
+      "xilinx_xc7_yosys": {
+        "lut": 1237,
+        "ff": 2176,
+        "dsp48e1": 38,
+        "carry4": 183,
+        "bram": 0,
+        "muxf": 0
+      },
+      "ecp5_yosys": {
+        "lut4": 1892,
+        "ff": 2455,
+        "mult18x18d": 76,
+        "ccu2c": 1129,
+        "dp16kd": 0
+      },
+      "ecp5_pnr_completed": true,
+      "timing_met_50mhz": false,
+      "fmax_mhz_ecp5": 45.68,
+      "critical_path_ns_ecp5": 21.891418563922944,
+      "throughput_msps_ecp5": 45.68
+    }
+  ],
+  "plot_path": "C:\\Users\\Dhruvika Verma\\.gemini\\antigravity\\scratch\\dlms-adaptive-equalizer\\results\\timing\\11_fpga_resource_and_timing.png"
+}

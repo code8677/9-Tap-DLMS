@@ -1,0 +1,40 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Compiled RTL simulation artifacts & waveforms (regenerate via scripts/)
+simulation/waveforms/*.vvp
+simulation/waveforms/*.vcd
+simulation/waveforms/*.fst
+simulation/waveforms/*.lxt*
+simulation/waveforms/*.ghw
+
+# Generated vector & RTL dump files (regenerate via python -m python.verification)
+simulation/input_vectors/*.txt
+simulation/expected_outputs/*.txt
+simulation/rtl_outputs/*.txt
+
+# Large Yosys netlists & verbose synthesis/PnR logs (keep synthesis_summary.json)
+results/synthesis/*_ecp5.json
+results/synthesis/*.log
+results/timing/*.log
+
+# Verilator / Vivado temporary directories
+obj_dir/
+*.jou
+*.str
+*.pb
+*.Xil/
+vivado*.log
+.Xil/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
